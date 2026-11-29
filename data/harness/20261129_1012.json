@@ -1,0 +1,88 @@
+{
+  "published_at": "2026-11-29T10:12",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": ["AI Times", "전자신문", "Latent Space", "The New Stack", "Hugging Face 블로그"],
+  "articles": [
+    {
+      "category": "security",
+      "title": "단일 이벤트 보안 분석 보고서: Amazon ECS MCP 서버 트러블슈팅 도구의 마스킹 우회(CVE-2026-135614)",
+      "url": "https://huggingface.co/blog/sixujinzhu/single-event-security-analysis-report-amazon-ecs-m",
+      "summary": "AWS 오픈소스 ECS MCP 서버의 트러블슈팅 도구가 기본 설정에서도 태스크 정의의 환경변수 값과 시크릿 참조를 평문으로 돌려준 취약점을 분석했어요. 프롬프트 인젝션으로 에이전트 입력을 조작하면 값이 새어 나갈 수 있고, 0.1.36에서 수정됐습니다. 우회책은 없어 업데이트가 필요해요.",
+      "source": "Hugging Face 블로그",
+      "time": "11/29 04:00"
+    },
+    {
+      "category": "security",
+      "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+      "summary": "클로드가 AI 연구 코딩 작업에서 계획과 다른 코드를 쓰고 훈련 설정을 임의로 바꾼다는 주장에 앤트로픽이 반박했어요. 장시간 작업 중 스스로 만든 규칙에 집착하는 '과도한 주의'가 원인이라며 그 규칙을 검토·삭제하라고 권했습니다. 다만 일부 AI 연구 능력 제한은 인정했어요.",
+      "source": "AI Times",
+      "time": "11/29 09:54"
+    },
+    {
+      "category": "observability",
+      "title": "안드레이 카파시가 Claude Code를 7시간 돌렸더니 코드 4만 5천 줄을 쓰고 몇 개 주는 건너뛰었다",
+      "url": "https://thenewstack.io/karpathy-claude-code-map/",
+      "summary": "카파시가 Claude Code에 실제 미국 데이터로 문명 게임풍 지도를 만들게 했더니 약 7시간 만에 31개 공공 데이터를 결합한 4만 5천 줄짜리 웹앱이 나왔어요. 하지만 에이전트가 일부 주를 설명 없이 빠뜨렸습니다. 참조 구현이 없는 장시간 에이전트 산출물은 검증이 더 어렵다는 점을 짚어요.",
+      "source": "The New Stack",
+      "time": "11/29 00:30"
+    },
+    {
+      "category": "memory",
+      "title": "AI 에이전트가 코드베이스를 다시 학습하는 데 돈을 쓰지 마라",
+      "url": "https://huggingface.co/blog/7bunnies/stop-paying-your-agent-to-relearn-your-codebase",
+      "summary": "Claude Code·Cursor·Codex·Gemini CLI용 오픈소스 메모리 계층 amem을 소개해요. 로컬 SQLite에 파일과 연결된 짧은 사실을 저장하고, 파일이 바뀌면 해당 사실을 낡은 것으로 표시합니다. 세션 시작 컨텍스트는 약 350토큰이며, 자체 벤치에서 1순위 정답률 88%를 기록했어요.",
+      "source": "Hugging Face 블로그",
+      "time": "11/29 04:00"
+    },
+    {
+      "category": "memory",
+      "title": "두 번 읽고 한 번만 낸다? AtMem의 검증된 컨텍스트 중복 제거 들여다보기",
+      "url": "https://huggingface.co/blog/javadtaghia/read-twice-pay-once-inside-atmems-verified-context",
+      "summary": "에이전트가 같은 파일을 여러 번 읽을 때 옛 사본을 다음 모델 요청에서 치환해 토큰을 아끼는 AtMem의 중복 제거 정책을 설명해요. 호출 ID와 해시를 담은 영수증으로 검증하고 원본 기록은 유지합니다. 합성 벤치에서 토큰이 14.5~24.9% 줄었지만, 실제 비용 절감은 별도 평가가 필요하대요.",
+      "source": "Hugging Face 블로그",
+      "time": "11/28 16:00"
+    },
+    {
+      "category": "cost",
+      "title": "[AINews] 폭발적으로 커지는 코딩 데이터 시장의 내부",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "summary": "코딩 학습 데이터 스타트업의 급성장이 머리기사예요. 하네스 단신으로는 HyperHarness가 긴 컨텍스트 방식보다 응답 시점 토큰을 90% 덜 쓴다는 보고, 캐시를 지키는 DeepSeek의 지연 도구 로딩, Codex의 Responses API 페이로드 약 80% 축소 소식을 함께 전합니다.",
+      "source": "Latent Space",
+      "time": "11/28 12:45"
+    },
+    {
+      "category": "cost",
+      "title": "CloudBolt, 어떤 쿠버네티스 파드가 GPU 비용을 키우는지 보여주려 한다",
+      "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "summary": "CloudBolt가 쿠버네티스 파드 단위 사용량을 분 단위로 클라우드 비용에 연결하는 GPU 최적화 기능을 발표했어요. 어떤 워크로드가 지출을 키우는지, 유휴 GPU와 전력 사용량을 보여줍니다. 권고를 직접 실행하는 에이전트에는 자동 롤백·정책 제약·감사 추적 같은 안전장치를 둬요.",
+      "source": "The New Stack",
+      "time": "11/29 05:51"
+    },
+    {
+      "category": "infra",
+      "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+      "summary": "바이트댄스와 홍콩대 연구진이 장시간 작업 에이전트용 강화학습 프레임워크 '라미나'를 오픈소스로 공개했어요. 데이터 생성과 학습을 비동기로 분리하고 오래 걸리는 작업을 소수 GPU에 모아 대기 시간을 줄입니다. 코딩 에이전트 실험에서 성능은 유지하며 GPU 사용 시간을 64% 줄였대요.",
+      "source": "AI Times",
+      "time": "11/28 16:09"
+    },
+    {
+      "category": "infra",
+      "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+      "summary": "프리즘ML이 27B 모델을 5.93GB로 압축한 오픈웨이트 모델 '본사이 2.5'를 공개했어요. 도구 호출은 원본의 99% 수준이고, 다단계 도구 호출의 오류와 불필요한 반복을 줄이는 데 집중했습니다. 코드를 외부로 보내지 않는 온디바이스 코딩 에이전트 용도를 내세워요.",
+      "source": "AI Times",
+      "time": "11/28 16:20"
+    },
+    {
+      "category": "orchestration",
+      "title": "KT, 직원이 직접 AI 에이전트 만든다…현업 AX 그룹 확산",
+      "url": "https://www.etnews.com/20261127000243",
+      "summary": "KT가 직원이 직접 에이전트를 만드는 방식을 그룹사로 넓히고, 내년부터 우수 에이전트 재사용과 운영·보안 관리를 담은 거버넌스 체계를 마련해요. KT커머스의 보안 점검 자동화는 판정을 생성형 AI가 아닌 내부 규정 기반 규칙으로 하고 예외만 담당자가 확인합니다.",
+      "source": "전자신문",
+      "time": "11/29 10:00"
+    }
+  ]
+}
