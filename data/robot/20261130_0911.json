@@ -1,0 +1,208 @@
+{
+  "published_at": "2026-11-30T09:11",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["로봇신문", "헬로티", "전자신문", "지디넷코리아"],
+  "articles": [
+    {
+      "category": "humanoid",
+      "title": "삼성, CES 2027서 휴머노이드 첫선…'일하는 로봇 손'사업화 시동",
+      "url": "https://www.etnews.com/20261129000031",
+      "summary": "삼성전자가 내년 1월 CES 2027에서 자체 휴머노이드를 처음 공개해요. RX 조직의 첫 결과물로, 화려한 동작보다 제조 현장에서 일하는 '로봇 손'에 집중했어요. 폴더블폰 힌지 가공 기술을 손에 적용했고, 먼저 자사 공장에 투입할 계획입니다.",
+      "source": "전자신문",
+      "time": "11/29 09:45"
+    },
+    {
+      "category": "humanoid",
+      "title": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
+      "url": "https://zdnet.co.kr/view/?no=20261129012127",
+      "summary": "볼보가 벨기에 겐트 공장에서 헥사곤의 휴머노이드 '에이온'을 시험하고, 내년 중반 생산라인 투입을 목표로 해요. 테슬라 옵티머스 양산, 현대차그룹의 아틀라스 2만5천 대 도입 계획 등 자동차 공장이 휴머노이드의 주 무대가 되고 있어요.",
+      "source": "지디넷코리아",
+      "time": "11/29 13:48"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 로보테라, 중국 우정 물류센터에 휴머노이드 로봇 45대 투입",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49854",
+      "summary": "로보테라가 중국우정 물류센터에 휴머노이드 45대를 넣어 소포를 분류기에 싣는 작업을 시험 중이에요. 처리량은 시간당 500~600개에서 일부 구간 약 1,200개로 늘었고 정확도는 90% 이상이에요. 장기 경제성은 더 검증이 필요해요.",
+      "source": "로봇신문",
+      "time": "11/30 00:37"
+    },
+    {
+      "category": "humanoid",
+      "title": "점점 빨라지는 휴머노이드 로봇 동작 학습 시간...오픈소스 개발 경쟁 가열",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49832",
+      "summary": "GPU 128개로 일주일 걸리던 휴머노이드 동작 학습이 단일 GPU로 약 3분까지 줄었어요. UC버클리 SuperMimic 이후 개선 오픈소스가 40개 넘게 쏟아지며, 스타트업의 개발 비용도 크게 낮아질 전망이에요.",
+      "source": "로봇신문",
+      "time": "11/29 23:36"
+    },
+    {
+      "category": "humanoid",
+      "title": "'젊은 로봇 공학자' (97) 한국기계연구원 문예철 선임연구원",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49859",
+      "summary": "휴머노이드 전신 제어·원격조종·학습 기반 제어를 연구하는 기계연 문예철 선임연구원 인터뷰예요. 시뮬레이션과 실제 로봇의 격차 문제를 짚고, 한국은 핵심 부품과 실세계 데이터 확보에 집중해야 한다고 조언했어요.",
+      "source": "로봇신문",
+      "time": "11/30 02:45"
+    },
+    {
+      "category": "physical_ai",
+      "title": "ETH 취리히-애플, AI 기반 4족 보행 로봇 자율주행 기술 개발…알프스 10km 산행 성공",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49860",
+      "summary": "ETH 취리히와 애플이 4족 보행 로봇용 AI 내비게이션 'ROAM'을 개발했어요. 시각-언어 모델과 강화학습 제어를 결합해, ANYmal D 로봇이 알프스 10.1km를 96.7% 자율로 이동했어요. Science Robotics에 실렸어요.",
+      "source": "로봇신문",
+      "time": "11/30 08:38"
+    },
+    {
+      "category": "physical_ai",
+      "title": "中 센스타임, 270억개 매개변수 로봇 AI 모델 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49858",
+      "summary": "센스타임이 VLA 제어와 코드 기반 제어를 결합한 270억 매개변수 로봇 AI 'SenseNova-RoboRSI-27B'를 공개했어요. 작업에 따라 두 방식을 골라 쓰며, 실제 산업 현장 검증이 남은 과제예요.",
+      "source": "로봇신문",
+      "time": "11/30 01:13"
+    },
+    {
+      "category": "physical_ai",
+      "title": "中 앤트그룹 로비앤트, 로봇 공간 인식·자율주행 AI 모델 오픈소스 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49855",
+      "summary": "앤트그룹 산하 로비앤트가 로봇의 공간 기억과 자율 이동을 돕는 '링봇 맵 2.0'과 '링봇 내비'를 오픈소스로 풀었어요. 장거리 이동 시 쌓이는 지도 오차를 줄여, 자체 모델이 없는 기업도 활용할 수 있어요.",
+      "source": "로봇신문",
+      "time": "11/30 00:49"
+    },
+    {
+      "category": "physical_ai",
+      "title": "日 NTT, 로봇 행동 전에 미래 예측하는 피지컬 AI 기술 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49831",
+      "summary": "NTT가 물체의 질량·자세·속도를 추정해 행동 결과를 미리 예측하는 월드모델 기반 피지컬 AI를 개발했어요. 선반 적재 성공률이 73.1%에서 92.3%로 올랐고, 무진과 공항 수하물 상하역 실증에 나설 계획이에요.",
+      "source": "로봇신문",
+      "time": "11/29 23:36"
+    },
+    {
+      "category": "physical_ai",
+      "title": "獨 뉴라로보틱스, 스페인에 대규모 피지컬 AI 실증·훈련센터 구축",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49857",
+      "summary": "뉴라로보틱스가 스페인 아라곤 주정부·코스타그룹과 MOU를 맺고 로봇 훈련시설 'NEURA Gym Aragón'과 피지컬 AI 실증구역을 짓기로 했어요. 수천만 유로 투자를 주도하며 2027년 중반 개소가 목표예요.",
+      "source": "로봇신문",
+      "time": "11/30 01:08"
+    },
+    {
+      "category": "physical_ai",
+      "title": "[헬로AX] AI 비전에서 로봇 제어까지…아이벡스, 제조 피지컬 AI 양산 적용 확대",
+      "url": "https://www.hellot.net/news/article.html?no=116685",
+      "summary": "아이벡스가 피지컬 AI를 불량 검사에서 부품 피킹·이송·조립 로봇으로 넓히고 있다고 밝혔어요. 모델을 재학습해 라인에 다시 배포하는 폐루프 체계가 핵심이에요. 이기종 로봇 제어와 불량 데이터 부족은 과제로 꼽혔어요.",
+      "source": "헬로티",
+      "time": "11/30 07:00"
+    },
+    {
+      "category": "industrial",
+      "title": "로봇에 숙련공 '손끝 감각'…엡손, 크리스탈 압전 포스센서로 정밀 공정 공략",
+      "url": "https://www.etnews.com/20261127000256",
+      "summary": "엡손이 자체 크리스탈 압전 기술로 만든 6축 포스센서와 'Force Guide' 기능으로 커넥터 삽입·연마 같은 숙련공 작업을 공략해요. 스카라 로봇 매출 점유율 1위를 내세우며 협동로봇 시장 진출도 예고했어요.",
+      "source": "전자신문",
+      "time": "11/29 16:00"
+    },
+    {
+      "category": "industrial",
+      "title": "獨 벤틱, 피지컬 AI 로봇 100대 설치 앞세워 美 진출 채비",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49841",
+      "summary": "뮌헨의 벤틱이 고객 현장에 로봇 약 100대를 설치하고 미국 진출을 준비해요. 변형체 예측 모델로 섬유·와이어하네스·탄소섬유처럼 기존 로봇이 다루기 어려운 부품을 처리하는 게 강점이에요.",
+      "source": "로봇신문",
+      "time": "11/29 23:34"
+    },
+    {
+      "category": "industrial",
+      "title": "미국 자율주행 기술, 도로 넘어 농장·건설현장으로 확대",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49862",
+      "summary": "KOTRA 보고서에 따르면 미국 농업·건설 현장에서 무인 운반트럭, 자율 트랙터 같은 자율 장비가 빠르게 늘고 있어요. 관련 시장은 2030년 467.8억 달러로 커질 전망이라 국내 센서·부품 기업에도 기회예요.",
+      "source": "로봇신문",
+      "time": "11/30 07:21"
+    },
+    {
+      "category": "industrial",
+      "title": "[헬로AX] 카덱스코리아, 생산·물류 연결하는 자동창고 전략 제시…제조AX 경쟁력↑",
+      "url": "https://www.hellot.net/news/article.html?no=116684",
+      "summary": "카덱스코리아가 오토스토어 기반 자동창고로 MES·ERP·WMS를 연결하는 전략을 소개했어요. 그리드 로봇이 빈을 꺼내 작업자에게 주고 로봇팔이 다음 공정으로 넘기는 식으로, 자재 공급까지 자동화해야 생산성이 오른다는 주장이에요.",
+      "source": "헬로티",
+      "time": "11/30 07:00"
+    },
+    {
+      "category": "service",
+      "title": "에프알티로보틱스, 스텝업 네오 미국 수출 110대 달성",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49856",
+      "summary": "웨어러블 로봇 기업 에프알티로보틱스가 무동력 허리 보조 외골격 '스텝업 네오'를 미국에 110대 수출했어요. 조지아주 물류창고 실증을 거쳤고, 스페인 33대 공급에 이어 유럽 여러 나라에서도 판매·실증 중이에요.",
+      "source": "로봇신문",
+      "time": "11/30 01:01"
+    },
+    {
+      "category": "service",
+      "title": "中 어센티즈, 외골격 장치로 獨 '티유브이슈드' 인간-기계 성능 인증",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49835",
+      "summary": "중국 어센티즈의 고관절 외골격이 TÜV SÜD 인간-기계 성능 인증을 받았어요. 경사로 근피로를 44% 이상 줄이고 대사 에너지를 최대 44.87% 절감했어요. 보행·계단·자전거 등 7가지 동작으로 시험했어요.",
+      "source": "로봇신문",
+      "time": "11/29 23:34"
+    },
+    {
+      "category": "service",
+      "title": "나노로봇으로 항암제 전달해보니…운송량 5.2배 개선",
+      "url": "https://zdnet.co.kr/view/?no=20261129121312",
+      "summary": "UNIST·칼텍 연구진이 근적외선을 받으면 가스를 내뿜어 움직이는 나노로봇 '브레인봇'을 만들었어요. 뇌종양 쥐 실험에서 뇌 조직 내 약물량이 5.2배 늘고 생존율도 높아졌어요. 임상 적용 전 안전성 검증이 필요해요.",
+      "source": "지디넷코리아",
+      "time": "11/29 12:13"
+    },
+    {
+      "category": "others",
+      "title": "美 MIT, 자체 센서·컴퓨터 탑재한 초소형 비행 로봇 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49830",
+      "summary": "MIT가 센서와 마이크로컨트롤러를 싣고 스스로 위치·자세를 추정하는 곤충 크기 날갯짓 로봇을 만들었어요. 외부 장비 없이 날아 해바라기에 착지했고, 인공 수분 같은 정밀농업 활용을 노려요.",
+      "source": "로봇신문",
+      "time": "11/30 01:25"
+    },
+    {
+      "category": "business",
+      "title": "골드만삭스 \"유니트리 기업 가치 과대평가됐다\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49850",
+      "summary": "골드만삭스가 유니트리에 '매도' 의견과 함께 종가보다 약 48% 낮은 목표주가를 제시했어요. 3분기 출하량은 글로벌 3위지만 점유율이 37%에서 27%로 떨어졌고, 2035년엔 약 6%까지 낮아질 것으로 봤어요.",
+      "source": "로봇신문",
+      "time": "11/29 23:21"
+    },
+    {
+      "category": "business",
+      "title": "유니트리 CEO \"빠르면 5년 내 중국 로봇 생산량, 자동차 넘어설 것\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49848",
+      "summary": "유니트리 왕싱싱 CEO는 5~10년 안에 중국 로봇 생산량이 자동차를 넘어 연 2,000만 대 이상이 될 수 있다고 했어요. 올해 휴머노이드 생산은 10만 대를 넘길 전망이고, 유니트리는 '소뇌+대뇌' 결합 모델을 곧 공개해요.",
+      "source": "로봇신문",
+      "time": "11/29 23:28"
+    },
+    {
+      "category": "business",
+      "title": "伊 엔젤리니 테크놀로지스, 오베르소닉 로보틱스 지분 인수",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49852",
+      "summary": "이탈리아 엔젤리니 테크놀로지스가 산업·헬스케어용 휴머노이드 'RoBee'를 만드는 오베르소닉 로보틱스 지분 일부를 인수했어요. 오베르소닉은 미국 중심 해외 진출을 노려요. 거래 금액은 공개되지 않았어요.",
+      "source": "로봇신문",
+      "time": "11/29 23:53"
+    },
+    {
+      "category": "business",
+      "title": "다인큐브, 차세대 AI 로봇 핵심 기술 국책과제 주관기업 선정",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49847",
+      "summary": "로봇 모션제어 기업 다인큐브가 산업부 로봇 핵심기술 국책과제 주관기관으로 뽑혔어요. 대형 로봇 제조사에 모션제어 SW를 공급 중이며, 내년 매출은 100억 원을 넘길 것으로 내다봤어요.",
+      "source": "로봇신문",
+      "time": "11/29 23:33"
+    },
+    {
+      "category": "business",
+      "title": "英 ID테크엑스, 서비스 로봇·휴머노이드·협동로봇 기술 발전 방향 제시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49851",
+      "summary": "ID테크엑스가 서비스 로봇·휴머노이드·협동로봇의 기술 성숙도를 분석했어요. 청소·배송 로봇이 가장 상용화됐고, 휴머노이드는 범용 작업 능력이 과제예요. 협동로봇은 2045년 포장 분야에서 가장 많이 쓰일 전망이에요.",
+      "source": "로봇신문",
+      "time": "11/29 23:46"
+    },
+    {
+      "category": "policy_event",
+      "title": "中 베이징 이좡서 휴머노이드 개발자 행사",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49849",
+      "summary": "베이징 이좡에서 휴머노이드 개발자 컨퍼런스와 'E-Bot Day 2026'이 열렸어요. 로봇 기업 300여 곳이 모인 이좡 클러스터에서 훈련장 고도화 이니셔티브와 휴머노이드의 책임 있는 혁신 공동 약속이 발표됐어요.",
+      "source": "로봇신문",
+      "time": "11/29 23:23"
+    }
+  ]
+}
