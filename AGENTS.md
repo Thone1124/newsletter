@@ -54,6 +54,20 @@
   - The New Stack: https://thenewstack.io
   - Hugging Face 블로그: https://huggingface.co/blog
 
+### 아침 브리핑
+- 국내:
+  - 연합뉴스: https://www.yna.co.kr
+  - 한국경제: https://www.hankyung.com
+  - 전자신문: https://www.etnews.com/
+  - 지디넷코리아: https://zdnet.co.kr
+  - 플래텀: https://platum.kr
+- 해외:
+  - TechCrunch: https://techcrunch.com
+  - CNBC: https://www.cnbc.com
+  - BBC News: https://www.bbc.com/news
+  - Reuters: https://www.reuters.com
+  - VentureBeat: https://venturebeat.com/category/ai/
+
 
 ## 월간 트렌드 보고서 작성
 '월간 트렌드 보고서 작성', '트렌드 보고서 작성' 같은 요청을 받으면, 시작 전에 [`references/trend-report-guide.md`](references/trend-report-guide.md)를 끝까지 읽고 그 절차대로 수행한다.

@@ -1,0 +1,44 @@
+{
+  "palette": [
+    "#db2777",
+    "#0891b2",
+    "#ca8a04",
+    "#4f46e5",
+    "#15803d",
+    "#b91c1c",
+    "#9333ea",
+    "#0d9488"
+  ],
+  "categories": [
+    {
+      "id": "ai",
+      "emoji": "🤖",
+      "label": "AI 산업",
+      "color": "#db2777"
+    },
+    {
+      "id": "tech-stocks",
+      "emoji": "📈",
+      "label": "기술주",
+      "color": "#0891b2"
+    },
+    {
+      "id": "politics",
+      "emoji": "🏛️",
+      "label": "정치(해외·국내)",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "startups",
+      "emoji": "🚀",
+      "label": "신규 사업·스타트업",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "world",
+      "emoji": "🌍",
+      "label": "월드 트렌드·핫이슈",
+      "color": "#15803d"
+    }
+  ]
+}
