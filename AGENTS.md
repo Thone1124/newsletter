@@ -55,18 +55,19 @@
   - Hugging Face 블로그: https://huggingface.co/blog
 
 ### 아침 브리핑
+주제별 우선 매체(괄호 안은 담당 주제). 여기에 없는 매체는 부족할 때만 보충으로 씀.
 - 국내:
-  - 연합뉴스: https://www.yna.co.kr
-  - 한국경제: https://www.hankyung.com
-  - 전자신문: https://www.etnews.com/
-  - 지디넷코리아: https://zdnet.co.kr
-  - 플래텀: https://platum.kr
+  - AI타임스 (AI 산업): https://www.aitimes.com
+  - 전자신문 (AI 산업): https://www.etnews.com/
+  - 한국경제 (기술주): https://www.hankyung.com
+  - 연합뉴스 (기술주, 정치, 월드 트렌드): https://www.yna.co.kr
+  - 플래텀 (스타트업): https://platum.kr
+  - 벤처스퀘어 (스타트업): https://www.venturesquare.net
 - 해외:
-  - TechCrunch: https://techcrunch.com
-  - CNBC: https://www.cnbc.com
-  - BBC News: https://www.bbc.com/news
-  - Reuters: https://www.reuters.com
-  - VentureBeat: https://venturebeat.com/category/ai/
+  - TechCrunch (AI 산업, 스타트업): https://techcrunch.com
+  - CNBC (기술주): https://www.cnbc.com
+  - BBC News (정치, 월드 트렌드): https://www.bbc.com/news
+  - Reuters (기술주, 월드 트렌드): https://www.reuters.com
 
 
 ## 월간 트렌드 보고서 작성
