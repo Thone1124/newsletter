@@ -90,6 +90,135 @@ def get_recipients(subject: Optional[str] = None) -> list[str]:
     return recipients
 
 
+_VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+
+def _parse_rules(css: str) -> list:
+    """단순 선택자(태그, .클래스, 자손 결합)만 골라 (우선순위, 선택자 조각, 선언) 목록으로 만듦.
+    :hover 같은 의사 선택자와 복잡한 선택자는 제외."""
+    rules = []
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    for order, m in enumerate(re.finditer(r"([^{}]+)\{([^{}]*)\}", css)):
+        decl = m.group(2).strip().rstrip(";")
+        for sel in m.group(1).split(","):
+            sel = sel.strip()
+            if not sel or re.search(r"[:\[>+~#*@]", sel):
+                continue
+            parts = []
+            for tok in sel.split():
+                mt = re.fullmatch(r"([A-Za-z][A-Za-z0-9]*)?((?:\.[\w-]+)*)", tok)
+                if not mt:
+                    parts = []
+                    break
+                parts.append((mt.group(1) or "", mt.group(2)))
+            if parts:
+                spec = sum(len([c for c in cl.split(".") if c]) for _, cl in parts) * 10 + sum(1 for t, _ in parts if t)
+                rules.append(((spec, order), parts, decl))
+    return sorted(rules, key=lambda r: r[0])
+
+
+def _matches(parts, stack) -> bool:
+    """stack: [(tag, {classes}), ...] 마지막이 현재 요소. 자손 결합 선택자를 매칭."""
+    def one(part, el):
+        tag, cls = part
+        classes = {c for c in cls.split(".") if c}
+        return (not tag or tag == el[0]) and classes <= el[1]
+
+    if not one(parts[-1], stack[-1]):
+        return False
+    i = len(stack) - 2
+    for part in reversed(parts[:-1]):
+        while i >= 0 and not one(part, stack[i]):
+            i -= 1
+        if i < 0:
+            return False
+        i -= 1
+    return True
+
+
+def inline_css(html: str) -> str:
+    """<style> 규칙을 각 요소의 style 속성으로 옮김 (표준 라이브러리만 사용).
+
+    네이버메일 등 일부 웹메일은 <head>의 <style>을 무시해 스타일이 사라지므로 발송 직전에 인라인화함.
+    <style> 블록은 그대로 두므로 지원하는 클라이언트에서는 이전과 동일하게 보임.
+    실패하면 원본 HTML 을 그대로 사용(발송은 계속).
+    """
+    from html import escape
+    from html.parser import HTMLParser
+
+    try:
+        css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", html, flags=re.S | re.I))
+        rules = _parse_rules(css)
+        if not rules:
+            return html
+
+        class Inliner(HTMLParser):
+            def __init__(self):
+                super().__init__(convert_charrefs=False)
+                self.out = []
+                self.stack = []
+                self.in_head = False
+
+            def _tag(self, tag, attrs, closing=""):
+                classes = set((dict(attrs).get("class") or "").split())
+                stack = self.stack + [(tag, classes)]
+                decls = [d for _, parts, d in rules if _matches(parts, stack)]
+                if decls and not self.in_head:
+                    # 규칙 선언 뒤에 기존 인라인 style 을 붙여 인라인 값이 우선하게 함
+                    existing = dict(attrs).get("style")
+                    attrs = [(k, v) for k, v in attrs if k != "style"]
+                    style = ";".join(decls)
+                    # 그라데이션을 못 읽는 클라이언트용 대체 배경색(첫 색)을 앞에 둠
+                    style = re.sub(r"background:(linear-gradient\([^,]+,\s*(#[0-9a-fA-F]{3,8}))", r"background-color:\2;background:\1", style)
+                    if existing:
+                        style += ";" + existing.strip().rstrip(";")
+                    attrs.append(("style", style))
+                items = [tag] + [k if v is None else f'{k}="{escape(v, quote=True)}"' for k, v in attrs]
+                return "<" + " ".join(items) + closing + ">"
+
+            def handle_starttag(self, tag, attrs):
+                if tag == "head":
+                    self.in_head = True
+                self.out.append(self._tag(tag, attrs))
+                if tag not in _VOID_TAGS:
+                    self.stack.append((tag, set((dict(attrs).get("class") or "").split())))
+
+            def handle_startendtag(self, tag, attrs):
+                self.out.append(self._tag(tag, attrs, " /"))
+
+            def handle_endtag(self, tag):
+                self.out.append(f"</{tag}>")
+                if tag == "head":
+                    self.in_head = False
+                for i in range(len(self.stack) - 1, -1, -1):
+                    if self.stack[i][0] == tag:
+                        del self.stack[i:]
+                        break
+
+            def handle_data(self, data):
+                self.out.append(data)
+
+            def handle_entityref(self, name):
+                self.out.append(f"&{name};")
+
+            def handle_charref(self, name):
+                self.out.append(f"&#{name};")
+
+            def handle_comment(self, data):
+                self.out.append(f"<!--{data}-->")
+
+            def handle_decl(self, decl):
+                self.out.append(f"<!{decl}>")
+
+        parser = Inliner()
+        parser.feed(html)
+        parser.close()
+        return "".join(parser.out)
+    except Exception as e:
+        print(f"Warning: CSS 인라인화 건너뜀 ({e})", file=sys.stderr)
+        return html
+
+
 def send_email(
     to: str,
     subject: str,
@@ -137,7 +266,7 @@ def send_email(
         msg.attach(part1)
 
         if body_html:
-            part2 = MIMEText(body_html, 'html')
+            part2 = MIMEText(inline_css(body_html), 'html', 'utf-8')
             msg.attach(part2)
 
         with smtplib.SMTP(smtp_server, smtp_port) as server:
