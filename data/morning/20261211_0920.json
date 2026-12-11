@@ -1,0 +1,128 @@
+{
+  "published_at": "2026-12-11T09:20",
+  "title": "아침 브리핑",
+  "emoji": "☀️",
+  "sources": ["AI타임스", "연합뉴스", "벤처스퀘어", "TechCrunch", "CNBC", "BBC News"],
+  "articles": [
+    {
+      "category": "tech-stocks",
+      "title": "뉴욕증시, AI 자금 불안에 긴축 우려까지…3% 안팎 급락(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261211009252072",
+      "summary": "10일(현지시간) 다우 3.13%, S&P500 2.91%, 나스닥 3.03% 하락으로 마감했다. 엔스케일이 자금난으로 앤트로픽 연계 데이터센터 건설을 일시 중단했다는 소식과, 11월 소비자물가가 전년 대비 3.7% 올라 연준 추가 긴축 경계가 커진 점이 겹쳤다.",
+      "source": "연합뉴스",
+      "time": "12/11 07:24"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "대만 TSMC 11월 매출 63.5% 증가…AI 붐 수혜",
+      "url": "https://www.yna.co.kr/view/AKR20261210151400089",
+      "summary": "TSMC의 11월 매출이 전년 같은 달보다 63.5% 늘어난 5,619억 대만달러로 11월 기준 역대 최고였다. 사상 최고였던 10월보다는 4.3% 적고, 1~11월 누적 매출은 45.3% 늘었다.",
+      "source": "연합뉴스",
+      "time": "12/10 15:49"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "비공개 청문회 뒤 의원들, Nvidia CEO Jensen Huang 강하게 비판",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "summary": "Jensen Huang이 하원 정보위원회 비공개 브리핑에 출석했고, 일부 의원은 그가 CEO를 맡아서는 안 된다고 말했다. Nvidia는 소형 클라우드 업체에 공급하는 AI 시스템의 소유권을 유지하고 최종 고객을 공개하게 하는 새 사업 모델을 내놨다.",
+      "source": "CNBC",
+      "time": "12/11 01:55"
+    },
+    {
+      "category": "ai",
+      "title": "아모데이, 타임 '올해의 인물'…2년 연속 AI 주역 선정",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+      "summary": "타임이 다리오 아모데이 앤트로픽 CEO를 2026년 '올해의 인물'로 단독 선정했다. 커버스토리는 앤트로픽의 안전 약속과 실제 관행 사이에 간극이 있다는 전·현직 내부자의 비판도 함께 다뤘다.",
+      "source": "AI타임스",
+      "time": "12/11 05:20"
+    },
+    {
+      "category": "ai",
+      "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
+      "summary": "앤트로픽이 오픈AI·옥타 등과 함께 만든 에이전트 신원·권한 관리 표준 WAG를 발표했다. OAuth 기반으로 에이전트마다 단기 자격증명을 따로 발급해 권한을 개별로 부여·추적·회수할 수 있고, MCP를 보완하는 역할이다.",
+      "source": "AI타임스",
+      "time": "12/10 16:32"
+    },
+    {
+      "category": "ai",
+      "title": "오픈AI, '닷츠'로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+      "summary": "오픈AI가 AI 비서 '닷츠'가 사용자 대신 전화를 거는 기능을 소규모 그룹에서 테스트하고 있다. 닷츠는 통화에서 AI 비서임을 항상 밝히며, 출시 일정과 대상은 공개되지 않았다.",
+      "source": "AI타임스",
+      "time": "12/10 18:44"
+    },
+    {
+      "category": "politics",
+      "title": "조희대 탄핵안 국회 통과…헌정사상 첫 대법원장 탄핵심판 개시(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261210177200001",
+      "summary": "국회가 10일 본회의에서 조희대 대법원장 탄핵소추안을 찬성 169표로 가결했고, 국민의힘은 표결에 불참했다. 의결서가 송달되면 직무가 정지돼 천대엽 대법관이 권한대행을 맡으며, 헌재는 접수 180일 안에 결론을 내야 한다.",
+      "source": "연합뉴스",
+      "time": "12/10 18:50"
+    },
+    {
+      "category": "politics",
+      "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261211007351079",
+      "summary": "가디 아이젠코트가 이끄는 이스라엘 새 연립정부가 10일(현지시간) 크네세트 신임 투표를 찬성 58표, 반대 50표로 통과해 출범했다. 네타냐후는 총리직을 잃고 야당 지도자가 됐으며, 새 정부는 5개 정당이 참여한 소수 연정이다.",
+      "source": "연합뉴스",
+      "time": "12/11 06:00"
+    },
+    {
+      "category": "politics",
+      "title": "캐나다, 사상 첫 해외 정보기관을 조용히 구축해 왔다…Carney 총리 공개",
+      "url": "https://www.bbc.com/news/articles/cmqj51yddq10o",
+      "summary": "Mark Carney 캐나다 총리가 해외 정보망을 이미 구축·운영해 왔으며 권한을 넓히는 법안을 새해에 발의하겠다고 밝혔다. 캐나다는 G7 가운데 전담 해외 인적정보기관이 없는 유일한 나라로 그동안 동맹국 정보에 의존해 왔다.",
+      "source": "BBC News",
+      "time": "12/11 03:01"
+    },
+    {
+      "category": "startups",
+      "title": "네이버, 간편결제 다음은 '간편물류'…2030년까지 메가 풀필먼트센터 10여개 이상 구축한다",
+      "url": "https://www.venturesquare.net/1135827/",
+      "summary": "네이버가 N배송 중심의 '간편물류' 전략을 발표했다. 2027년 말 첫 메가 풀필먼트센터를 열고 2030년까지 10여 개 이상으로 늘리며, 2027년 말까지 서울 전역에 당일·새벽배송을 제공한다는 계획이다.",
+      "source": "벤처스퀘어",
+      "time": "12/10 23:13"
+    },
+    {
+      "category": "startups",
+      "title": "스케일아시아벤처스, 4500만달러 AI 펀드 결성…실리콘밸리와 한·일 산업 자본 잇는다",
+      "url": "https://www.venturesquare.net/1135723/",
+      "summary": "팔로알토 기반 스케일아시아벤처스가 초기 단계 AI 펀드 2호를 4,500만 달러 규모로 결성했다. 삼성·LG·신세계와 일본 NEC·스미토모 등이 출자자·공동투자자로 참여하고, 서울에 파트너 2명이 합류했다.",
+      "source": "벤처스퀘어",
+      "time": "12/10 22:16"
+    },
+    {
+      "category": "startups",
+      "title": "AI 핀테크 Rogo, 직전 대형 투자 8개월 만에 기업가치 37억 5천만 달러",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "summary": "투자은행·자산운용사용 AI 금융 분석 도구를 만드는 Rogo가 시리즈E로 4억 달러를 유치해 기업가치 37억 5천만 달러를 인정받았다. 회사는 연간 반복 매출이 1억 달러를 넘었고 고객사가 500곳 이상이라고 밝혔다.",
+      "source": "TechCrunch",
+      "time": "12/11 06:09"
+    },
+    {
+      "category": "world",
+      "title": "영국 기상청 \"내년 지구관측 사상 가장 더울 수도\"",
+      "url": "https://www.yna.co.kr/view/AKR20261210149100009",
+      "summary": "영국 기상청이 내년 전 지구 평균 기온이 산업화 이전보다 1.7℃ 높아 1850년 관측 시작 이래 최고치가 될 것이 거의 확실하다고 전망했다. 매우 강한 엘니뇨와 온실가스 농도 증가가 원인으로 꼽혔다.",
+      "source": "연합뉴스",
+      "time": "12/10 15:45"
+    },
+    {
+      "category": "world",
+      "title": "WHO, 에볼라 확산 민주콩고 '6개월 휴전' 촉구",
+      "url": "https://www.yna.co.kr/view/AKR20261211003400099",
+      "summary": "WHO 사무총장이 유엔 안보리에서 에볼라 대응을 위해 민주콩고 동부에 최소 6개월 휴전을 요구해 달라고 촉구했다. 12월 7일 기준 누적 확진은 1만2천888명, 사망은 6천416명이다.",
+      "source": "연합뉴스",
+      "time": "12/11 02:02"
+    },
+    {
+      "category": "world",
+      "title": "싱가포르 Changi 공항 해킹으로 승객 170만 명 정보 유출",
+      "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
+      "summary": "Changi 공항 지원 시스템이 해킹돼 승객 약 170만 명의 항공 예약 관련 정보가 여권 정보를 포함해 유출됐다. 공항 측은 카드·은행 정보는 유출되지 않았고 항공편 운항은 정상이라고 밝혔다.",
+      "source": "BBC News",
+      "time": "12/10 20:25"
+    }
+  ]
+}
