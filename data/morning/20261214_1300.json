@@ -1,0 +1,128 @@
+{
+  "published_at": "2026-12-14T13:00",
+  "title": "아침 브리핑",
+  "emoji": "☀️",
+  "sources": ["AI타임스", "한국경제", "연합뉴스", "벤처스퀘어", "TechCrunch", "CNBC", "BBC News"],
+  "articles": [
+    {
+      "category": "politics",
+      "title": "'언론사 단전·단수' 이상민 징역9년…'12·3 내란' 첫 유죄 확정(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261214062251004",
+      "summary": "대법원이 14일 내란 중요임무 종사 등 혐의로 기소된 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했다. 비상계엄 관련 내란 혐의 피고인 가운데 유죄가 확정된 것은 처음이다.",
+      "source": "연합뉴스",
+      "time": "12/14 11:42"
+    },
+    {
+      "category": "politics",
+      "title": "G20에 젤렌스키 안부르고 푸틴 부른 트럼프…러 \"푸틴 화상 참석\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261213021952009",
+      "summary": "크렘린궁이 14일부터 이틀간 미국에서 열리는 G20 정상회의에 푸틴 대통령이 화상으로 참석한다고 확인했고, 현장에는 라브로프 외무장관이 간다. 미국은 유럽 국가들의 요청에도 젤렌스키 우크라이나 대통령을 초청하지 않았다.",
+      "source": "연합뉴스",
+      "time": "12/13 20:58"
+    },
+    {
+      "category": "politics",
+      "title": "캐나다·인도, 양국 간 관세 대부분 인하·철폐하기로…Carney 총리 발표",
+      "url": "https://www.bbc.com/news/articles/cqp9deerlrgdo",
+      "summary": "Mark Carney 캐나다 총리와 Narendra Modi 인도 총리가 포괄적경제동반자협정(CEPA) 협상 타결을 발표했으며, 최종 확정과 서명은 남아 있다. Carney 총리는 양국 간 교역 상품·서비스의 95%에서 관세가 인하되거나 철폐된다고 밝혔다.",
+      "source": "BBC News",
+      "time": "12/13 12:36"
+    },
+    {
+      "category": "ai",
+      "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+      "summary": "개빈 뉴섬 캘리포니아 주지사가 AI의 재귀적 자기개선(RSI) 제한과 위험 모델 긴급 가동 중단 제도를 추진하는 행정명령에 서명했다. 내년 1월 1일부터는 AI·자동화가 주요 원인인 대규모 해고를 신고할 때 그 사실을 밝혀야 한다.",
+      "source": "AI타임스",
+      "time": "12/13 18:15"
+    },
+    {
+      "category": "ai",
+      "title": "바이두, 중국 수출 금지 엔비디아 B300 6144개 사용 의혹",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218403",
+      "summary": "바이두 '패들패들' 관련 깃허브 게시물에 수출 금지 대상인 엔비디아 B300으로 보이는 GPU와 서버 768대 정보가 올라왔다가 삭제됐다고 톰스하드웨어가 보도했다. 설치 위치가 확인되지 않았고 해외 데이터센터 임대일 수도 있어 규제 위반으로 단정할 수는 없다.",
+      "source": "AI타임스",
+      "time": "12/14 12:04"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI, 매출 성장세 크게 둔화한 것으로 알려져",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "WSJ 보도에 따르면 OpenAI는 11월 매출 목표 대부분을 달성하지 못했고, 엔터프라이즈 제품 매출은 목표에 42% 못 미쳤다. 전월 대비 성장률은 기업 고객 1%, 소비자 사업 6%로 전해졌다.",
+      "source": "TechCrunch",
+      "time": "12/13 02:27"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "외국인들 하루 만에 1.8조 던졌다…삼전닉스 '운명의 한 주'",
+      "url": "https://www.hankyung.com/article/2026121479317",
+      "summary": "11일 기준 삼성전자·SK하이닉스 합산 시가총액이 코스피 전체의 44.59%로 7개월 만에 가장 낮아졌고, 이날 외국인은 두 종목을 1조8410억원 순매도했다. 14일 장 초반에는 미국 반도체주 반등 영향으로 두 종목 모두 올랐다.",
+      "source": "한국경제",
+      "time": "12/14 10:38"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "\"삼성전자가 3000억 베팅한대\"…덩달아 줄줄이 몸값 뛴 주식 [종목+]",
+      "url": "https://www.hankyung.com/article/2026121476186",
+      "summary": "삼성전자가 미국 법인을 통해 AI 반도체 스타트업 리벨리온의 약 3000억원 규모 유상증자 참여를 검토 중이라는 보도가 나왔고, 조건은 확정되지 않았다. 이 소식에 리벨리온에 투자한 벤처캐피털 상장사 주가가 14일 장 초반 올랐다.",
+      "source": "한국경제",
+      "time": "12/14 09:36"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "하락한 한 주 뒤 미국 주가지수 선물 상승: 실시간 업데이트",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "summary": "지난주 다우 3.5%, S&P500 3.2%, 나스닥 2.5% 하락한 뒤 일요일 밤(현지시간) 미국 주가지수 선물은 소폭 올랐다. 이번 주에는 월요일 Oracle 실적, 화요일 11월 생산자물가지수, 목요일 Micron 실적 발표가 예정돼 있다.",
+      "source": "CNBC",
+      "time": "12/14 08:02"
+    },
+    {
+      "category": "startups",
+      "title": "키노라이츠, 콘텐츠 검색에서 OTT 운영까지…시리즈B 투자 유치·왓챠 인수 마무리",
+      "url": "https://www.venturesquare.net/1136957/",
+      "summary": "콘텐츠 검색 서비스 키노라이츠가 시리즈B 투자를 유치했고 금액은 공개하지 않았다. 서울회생법원이 키노라이츠를 인수자로 하는 왓챠 회생계획안을 인가해 왓챠는 키노라이츠 자회사가 됐다.",
+      "source": "벤처스퀘어",
+      "time": "12/14 02:23"
+    },
+    {
+      "category": "startups",
+      "title": "라이드플럭스, 운전석 비운 자율주행택시 시대 열다…서울 상암서 국내 첫 시민 대상 서비스",
+      "url": "https://www.venturesquare.net/1136846/",
+      "summary": "라이드플럭스가 12월 15일부터 서울 상암동 약 1.2㎢ 구역에서 운전석이 빈 자율주행택시를 시민 대상으로 운행한다. 조수석에 안전관리자가 타고 평일 오전 10시~오후 5시에 운행하며 초기 약 10개월은 무료다.",
+      "source": "벤처스퀘어",
+      "time": "12/14 00:20"
+    },
+    {
+      "category": "startups",
+      "title": "Google, 데이터 라벨링 스타트업 Mercor와의 작업 중단했을 수도",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "Forbes 보도에 따르면 Mercor의 주요 고객인 Google이 Mercor와의 작업을 일시 중단했고, Google은 논평하지 않았다. Mercor는 중국 AI 기업의 모델 증류를 도왔다는 의혹을 받고 있으며 CEO는 이를 부인했다.",
+      "source": "TechCrunch",
+      "time": "12/13 05:50"
+    },
+    {
+      "category": "world",
+      "title": "中간쑤성 5.8 지진에 최소 39명 사망…시진핑, 전력구조 지시(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261214027052083",
+      "summary": "14일 오전 5시 13분(현지시간) 중국 간쑤성 바이인시 후이닝현에서 규모 5.8 지진이 일어나 오전 10시 기준 39명이 숨졌다. 현지에 눈이 계속 내려 구조가 어려운 상황이며 사상자 수는 더 바뀔 수 있다.",
+      "source": "연합뉴스",
+      "time": "12/14 11:41"
+    },
+    {
+      "category": "world",
+      "title": "AI가 과자봉지를 권총으로 오인…美경찰 출동해 고교생 수갑채워",
+      "url": "https://www.yna.co.kr/view/AKR20261214076000009",
+      "summary": "미국 메릴랜드주의 고교 미식축구 선수 4명과 가족이 AI 무기 탐지 시스템의 오경보로 수갑이 채워졌다며 교육 당국·경찰·보안업체를 상대로 소송을 냈다. 담당자들이 검토 후 경보를 취소했지만 영상이 경찰에 전달돼 신고로 이어졌다.",
+      "source": "연합뉴스",
+      "time": "12/14 11:44"
+    },
+    {
+      "category": "world",
+      "title": "세르비아 폭발 사망자 14명으로 늘어…수천 명 여전히 대피 중",
+      "url": "https://www.bbc.com/news/articles/cm4gn5dd5w29o",
+      "summary": "세르비아 베오그라드 인근 국영 폭약 공장 폭발로 14명이 숨지고 1,700명 넘게 다쳤으며 주민 6,000명 이상이 아직 대피해 있다. 원인은 밝혀지지 않았고 세르비아는 사흘간 국가 애도 기간에 들어갔다.",
+      "source": "BBC News",
+      "time": "12/14 05:14"
+    }
+  ]
+}
