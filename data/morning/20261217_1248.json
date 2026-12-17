@@ -1,0 +1,137 @@
+{
+  "published_at": "2026-12-17T12:48",
+  "title": "아침 브리핑",
+  "emoji": "☀️",
+  "sources": [
+    "AI타임스",
+    "한국경제",
+    "연합뉴스",
+    "벤처스퀘어",
+    "뉴시스",
+    "TechCrunch",
+    "CNBC",
+    "BBC News"
+  ],
+  "articles": [
+    {
+      "category": "ai",
+      "title": "주 법무장관들 \"프런티어 AI 규제에 새 법은 필요 없다\"",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "미국 4개 주 법무장관이 Google, OpenAI, Anthropic, Meta 등을 상대로 소송을 냈다. 독립 기관이 안전을 검증할 때까지 고위험 AI의 개발과 출시를 멈춰 달라는 내용으로, 새 법이 아닌 기존 법을 근거로 삼았다.",
+      "source": "TechCrunch",
+      "time": "12/17 05:48"
+    },
+    {
+      "category": "ai",
+      "title": "오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218539",
+      "summary": "오픈AI가 이르면 내년 2월 말 상장 서류를 공개 제출하고 봄에 상장하는 방안을 검토 중이며, 일정은 확정되지 않았다. 올해 매출 350억달러에 현금 소진 450억달러가 예상돼 일부 은행은 대출 한도 확대를 꺼리고 있다.",
+      "source": "AI타임스",
+      "time": "12/17 11:17"
+    },
+    {
+      "category": "ai",
+      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "summary": "구글 딥마인드가 취약점 찾기와 보안 패치 작성을 자동화하는 보안 전용 모델 '제미나이 티타늄'을 내놨다. 악용 우려 때문에 일반 공개 없이 심사를 통과한 기반 시설 운영사, 동맹국 정부, 보안 기업에만 제공한다.",
+      "source": "AI타임스",
+      "time": "12/17 05:48"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "반도체주 랠리에 3대 지수 상승…나스닥 1.48%↑ [뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121751076",
+      "summary": "16일 뉴욕증시에서 나스닥이 1.48%, S&P500이 1.17% 올랐고 다우는 0.43% 올라 5거래일 연속 하락을 끝냈다. 필라델피아 반도체지수가 약 6% 뛰었고 마이크론 7.87%, AMD 9.30%, 엔비디아 3.41% 상승했다.",
+      "source": "한국경제",
+      "time": "12/17 07:13"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "[오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피",
+      "url": "https://www.hankyung.com/article/202612175936i",
+      "summary": "17일 오전 11시 13분쯤 코스피는 2.16% 오른 5,148.35, 코스닥은 1.34% 오른 742.32였다. 뉴욕 반도체주 급등 영향으로 반도체 대형주가 올랐고 기관이 코스피에서 4,152억원을 순매수했다. 장중 수치라 마감과 다를 수 있다.",
+      "source": "한국경제",
+      "time": "12/17 11:19"
+    },
+    {
+      "category": "tech-stocks",
+      "title": "Samsung, Texas 투자 1,330억 달러로 확대하고 반도체 공장 3곳 추가 건설",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "summary": "Samsung이 Texas 투자 규모를 370억 달러에서 최대 1,330억 달러로 늘리고 반도체 공장 3곳을 더 짓기로 했다. 새 공장은 2나노 이하 첨단 칩을 만들며, 핵심 고객은 165억 달러 계약을 맺은 Tesla다.",
+      "source": "CNBC",
+      "time": "12/17 00:15"
+    },
+    {
+      "category": "politics",
+      "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261217060000004",
+      "summary": "헌법재판소가 17일 오전 10시 재판관 9명 전원이 참여하는 평의를 열어 조희대 대법원장 탄핵심판 사건을 처음 논의했다. 조 대법원장 측 대리인은 국회의 탄핵소추권 남용 여부를 중점 검토 중이라고 밝혔고, 답변서 제출 기한은 21일이다.",
+      "source": "연합뉴스",
+      "time": "12/17 10:05"
+    },
+    {
+      "category": "politics",
+      "title": "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261216156252504",
+      "summary": "합참은 북한이 16일 오후 4시 20분께 평안북도 정주군 일대에서 서해상으로 근거리 탄도미사일을 포함한 발사체 여러 발을 쐈다고 밝혔다. 북한의 탄도미사일 발사는 10일 이후 6일 만이며 올해 21번째다.",
+      "source": "연합뉴스",
+      "time": "12/16 20:24"
+    },
+    {
+      "category": "politics",
+      "title": "시리아 남부에서 이스라엘 포격으로 UN 평화유지군 4명 사망, UN 측 밝혀",
+      "url": "https://www.bbc.com/news/articles/c6j9mkke711no",
+      "summary": "시리아 남부 골란고원 일대 UN 평화유지군 진지가 이스라엘군 포격을 받아 네팔 대원 4명이 숨졌다고 UN이 밝혔다. 이스라엘은 의도하지 않은 오발이라며 유감을 표하고 조사하겠다고 했고, 네팔과 시리아 정부는 국제법 위반이라고 규탄했다.",
+      "source": "BBC News",
+      "time": "12/17 01:46"
+    },
+    {
+      "category": "startups",
+      "title": "Ramp, 30억 달러 유치로 6개월 만에 기업가치 거의 두 배",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "법인카드로 시작한 지출 관리 회사 Ramp가 기업가치 780억 달러로 30억 달러를 모은다. 고객사는 10만 곳이고, 자금은 결제와 결산을 대신 처리하는 AI 도구 개발에 쓴다.",
+      "source": "TechCrunch",
+      "time": "12/17 00:54"
+    },
+    {
+      "category": "startups",
+      "title": "디캠프, ‘배치’ 9기 스타트업 10개사 선정…투자 유치 이력 중심의 선발 기준도 바꾼다",
+      "url": "https://www.venturesquare.net/1138115/",
+      "summary": "디캠프가 스케일업 프로그램 '배치' 9기로 스타트업 10곳을 뽑았다. 10기부터는 업종 제한을 없애고 투자받은 적 없는 팀도 지원할 수 있으며, 모집은 2027년 1월 5일까지다.",
+      "source": "벤처스퀘어",
+      "time": "12/17 11:21"
+    },
+    {
+      "category": "startups",
+      "title": "데이블, AI 검색이 언론사에 가져온 트래픽은 얼마나 될까…‘GEO 대시보드’ 출시",
+      "url": "https://www.venturesquare.net/1137964/",
+      "summary": "데이블이 ChatGPT, Gemini 같은 AI 답변 속 링크를 타고 들어온 방문을 기사별로 보여 주는 언론사용 'GEO 대시보드'를 출시했다. 자사 광고 플랫폼 DNA를 쓰는 언론사는 추가 비용 없이 쓸 수 있다.",
+      "source": "벤처스퀘어",
+      "time": "12/16 23:08"
+    },
+    {
+      "category": "world",
+      "title": "EU·인도, FTA 서명…전세계 GDP ¼·20억명 거대시장 탄생",
+      "url": "https://www.yna.co.kr/view/AKR20261217003800098",
+      "summary": "EU와 인도가 16일(현지시간) 브뤼셀에서 자유무역협정에 서명했다. 세계 GDP의 약 25%, 인구 20억명 규모 시장이며, 유럽의회 승인과 27개 회원국 비준이 남아 발효는 내년으로 넘어갈 전망이다.",
+      "source": "연합뉴스",
+      "time": "12/17 03:16"
+    },
+    {
+      "category": "world",
+      "title": "英, BBC 수신료제도 2028년 개편…'비시청 가구도 납부해야'",
+      "url": "https://www.yna.co.kr/view/AKR20261217068500009",
+      "summary": "영국 정부가 2028년부터 BBC 시청 여부와 상관없이 모든 가구에 수신료를 부과하기로 했다. 대신 연 180파운드에서 150파운드로 낮추고 저소득 가구는 100파운드만 내며, 야당 보수당은 재집권하면 폐기하겠다고 밝혔다.",
+      "source": "연합뉴스",
+      "time": "12/17 10:38"
+    },
+    {
+      "category": "world",
+      "title": "네팔, 8월 대홍수 사망 4027명, 실종자 포함 4627명으로 확정",
+      "url": "https://newsis.com/view/NISX20261217_0003912713",
+      "summary": "네팔 재난당국이 8월 26일 돌발 홍수의 사망자를 4027명, 실종자를 포함하면 4627명으로 16일 발표했다. 1만3795명이 구조됐고 수력발전소 12곳과 도로, 다리, 마을이 파괴됐다.",
+      "source": "뉴시스",
+      "time": "12/17 10:47"
+    }
+  ]
+}
